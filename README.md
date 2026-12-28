@@ -167,7 +167,7 @@ _Boat as a first-class provider inside other products._
 - [OpenBot](https://github.com/openbot-hub/openbot) — Local-first desktop for teams of AI agents; hosted account servers start from named Boat snapshot templates and use Boat webhooks `snapshot` `webhooks`
 - [openclaw](https://github.com/openclaw/openclaw) — Agent framework with first-party Boat support (docs/install/boat.md)
 - [Sandbox Router (boat)](https://www.npmjs.com/package/@finalai/sandbox-router-boat) — Boat provider for the Sandbox Router over the public REST API `api`
-- [sbx](https://github.com/sbxhq/sbx) — Open-source orchestrator: a recipe in the repository gives every branch, pull request and coding agent its own sandbox with the app running, its own services and a preview link. Boat is one provider among E2B, Daytona, Modal and others `agent` `resume`
+- [sbx](https://github.com/sbxhq/sbx) — Open-source orchestrator: every branch, pull request and coding agent gets its own sandbox with the app already running, its own database and a preview link, from one recipe in the repository. Boat is one provider among E2B, Daytona, Modal and others `agent` `resume`
 - [Suparagent](https://github.com/Anil-matcha/suparagent) — Open-source AI coworkers with isolated computers and approvals; hosted preview is BYO-Boat-key `api`
 - [Zeron](https://github.com/zeronsh/zeron) — Native control plane for Claude Code/Codex/Cursor/Devin; Boat is the default sandbox provider
 

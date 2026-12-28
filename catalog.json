@@ -924,7 +924,7 @@
       "author_link": "https://github.com/sbxhq",
       "active": true,
       "date_added": "2026-12-28",
-      "description": "Open-source orchestrator: a recipe in the repository gives every branch, pull request and coding agent its own sandbox with the app running, its own services and a preview link. Boat is one provider among E2B, Daytona, Modal and others",
+      "description": "Open-source orchestrator: every branch, pull request and coding agent gets its own sandbox with the app already running, its own database and a preview link, from one recipe in the repository. Boat is one provider among E2B, Daytona, Modal and others",
       "primitives": [
         "agent",
         "resume"
