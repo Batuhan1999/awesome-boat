@@ -26,8 +26,8 @@ Edit resources.csv, then run `python3 generate_readme.py`. Do not edit README.md
 - CI & Testing: 11
 - Persistence & Lifecycle: 6
 - SDKs & Observability: 9
-- Platform Integrations: 16
+- Platform Integrations: 15
 - Demos & Spectacles: 6
 - Adjacent: 3
 
-Active entries: 90. Rendered: 2026-12-28.
+Active entries: 89. Rendered: 2026-12-28.

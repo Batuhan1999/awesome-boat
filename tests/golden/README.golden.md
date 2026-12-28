@@ -30,7 +30,7 @@ Primitive tags, used only when the entry itself names them:
 
 ## Ecosystem pulse
 
-<sub>Top 1 GitHub-hosted entries by stars, collected nightly from the GitHub API. As of 2026-12-18; 76 active GitHub-hosted entries in the list.</sub>
+<sub>Top 1 GitHub-hosted entries by stars, collected nightly from the GitHub API. As of 2026-12-18; 75 active GitHub-hosted entries in the list.</sub>
 
 | Repository | Stars | Forks |
 |---|---:|---:|
@@ -44,7 +44,7 @@ Primitive tags, used only when the entry itself names them:
 - [CI & Testing](#ci--testing) — 11
 - [Persistence & Lifecycle](#persistence--lifecycle) — 6
 - [SDKs & Observability](#sdks--observability) — 9
-- [Platform Integrations](#platform-integrations) — 16
+- [Platform Integrations](#platform-integrations) — 15
 - [Demos & Spectacles](#demos--spectacles) — 6
 - [Adjacent](#adjacent) — 3
 
@@ -173,8 +173,7 @@ _Boat as a first-class provider inside other products._
 - [brain-kit](https://github.com/schlessera/brain-kit) — External compute provider: Boat sandboxes as a built-in transport (@schlessera/brain-compute-boat)
 - [ComputeSDK boat adapter](https://github.com/computesdk/computesdk/tree/main/packages/boat) — Official ComputeSDK adapter: Ubuntu sandboxes with streaming, named snapshots and preview URLs `snapshot`
 - [notte](https://github.com/nottelabs/notte) — Agent framework with Boat examples (examples/boat/)
-- [omnigent](https://github.com/omnigent-ai/omnigent) — Boat provider support (PR #9873)
-- [OneCLI](https://github.com/onecli/onecli) — Agent vault: API keys never enter the sandbox; works with sign-in-with-boat
+- [OneCLI](https://github.com/onecli/onecli) — Agent vault: API keys never enter the sandbox. Boat is one named sandbox among E2B, Daytona, Modal, and Vercel
 - [OpenBot](https://github.com/openbot-hub/openbot) — Local-first desktop for teams of AI agents; hosted account servers start from named Boat snapshot templates and use Boat webhooks `snapshot` `webhooks`
 - [openclaw](https://github.com/openclaw/openclaw) — Agent framework with first-party Boat support (docs/install/boat.md)
 - [Sandbox Router (boat)](https://www.npmjs.com/package/@finalai/sandbox-router-boat) — Boat provider for the Sandbox Router over the public REST API `api`
@@ -207,4 +206,4 @@ _Self-hosted alternatives and cross-platform comparisons._
 
 **Adding something?** Open a [resource issue](https://github.com/nikolas-sapa/awesome-boat/issues/new?template=recommend-resource.yml) or a PR. One line on what it does and a link is enough. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-<sub>Descriptions are the authors' own, compressed. Snapshot discipline: stats quoted per-entry carry their capture date. 90 active entries. Last render: 2026-12-18.</sub>
+<sub>Descriptions are the authors' own, compressed. Snapshot discipline: stats quoted per-entry carry their capture date. 89 active entries. Last render: 2026-12-18.</sub>

@@ -85,8 +85,26 @@ def validate(rows, categories, primitives=()):
     return errors
 
 
+def active_github_repos():
+    """owner/repo for active rows whose link is a github.com URL."""
+    repos = set()
+    if not CSV_PATH.exists():
+        return repos
+    with CSV_PATH.open(newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            if not is_active(r):
+                continue
+            parts = r.get("link", "").strip().rstrip("/").split("//")[-1].split("/")
+            if len(parts) >= 3 and parts[0] == "github.com":
+                repos.add(f"{parts[1]}/{parts[2]}")
+    return repos
+
+
 def load_ticker_top(max_rows=10):
-    """Return (as_of_date, [rows]) for the newest ticker snapshot, or None when absent/empty."""
+    """Return (as_of_date, [rows]) for the newest ticker snapshot, or None when absent/empty.
+
+    Inactive catalog entries stay in the historical ticker file and drop out of this ranking.
+    """
     if not TICKER.exists():
         return None
     with TICKER.open(newline="", encoding="utf-8") as f:
@@ -94,7 +112,8 @@ def load_ticker_top(max_rows=10):
     if not rows:
         return None
     latest = max(r["date"] for r in rows)
-    snap = [r for r in rows if r["date"] == latest]
+    allowed = active_github_repos()
+    snap = [r for r in rows if r["date"] == latest and r["repo"] in allowed]
     snap.sort(key=lambda r: int(r.get("stars") or 0), reverse=True)
     return latest, snap[:max_rows]
 

@@ -62,7 +62,7 @@
   ],
   "counts": {
     "total": 91,
-    "active": 90
+    "active": 89
   },
   "entries": [
     {
@@ -754,9 +754,9 @@
       "link": "https://github.com/omnigent-ai/omnigent",
       "author": "omnigent-ai",
       "author_link": "https://github.com/omnigent-ai",
-      "active": true,
+      "active": false,
       "date_added": "2026-12-18",
-      "description": "Boat provider support (PR #9873)",
+      "description": "PR #9873 (Add Boat.dev managed sandbox provider) closed unmerged 2026-12-23; not on main",
       "primitives": []
     },
     {
@@ -911,7 +911,7 @@
       "author_link": "https://github.com/onecli",
       "active": true,
       "date_added": "2026-12-19",
-      "description": "Agent vault: API keys never enter the sandbox; works with sign-in-with-boat",
+      "description": "Agent vault: API keys never enter the sandbox. Boat is one named sandbox among E2B, Daytona, Modal, and Vercel",
       "primitives": []
     },
     {

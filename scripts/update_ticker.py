@@ -24,6 +24,8 @@ def github_repos():
     repos = set()
     with CSV_PATH.open(newline="", encoding="utf-8") as f:
         for r in csv.DictReader(f):
+            if r.get("active", "").strip().upper() != "TRUE":
+                continue
             parts = r["link"].strip().rstrip("/").split("//")[-1].split("/")
             if len(parts) >= 3 and parts[0] == "github.com":
                 repos.add(f"{parts[1]}/{parts[2]}")

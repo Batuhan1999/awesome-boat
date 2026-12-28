@@ -104,6 +104,7 @@ def test_render_excludes_inactive_entries(config):
 def test_render_pulse_section(config, tmp_path, monkeypatch):
     cats, intro, note, _, badges = config
     monkeypatch.setattr(gen, "TICKER", tmp_path / "ticker.csv")
+    monkeypatch.setattr(gen, "active_github_repos", lambda: {"example/big"})
     with (tmp_path / "ticker.csv").open("w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["date", "repo", "stars", "forks"])
@@ -113,6 +114,7 @@ def test_render_pulse_section(config, tmp_path, monkeypatch):
     text = gen.render(two_rows(), cats, intro, note, today=FIXED_DATE)
     assert "## Ecosystem pulse" in text
     assert "example/big" in text and "900" in text
+    assert "example/small" not in text  # inactive repos stay in the ticker file and leave the ranking
     assert "example/old" not in text  # stale snapshot must not leak in
     assert "As of 2026-12-23" in text
 
