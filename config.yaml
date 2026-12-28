@@ -23,7 +23,7 @@ categories:
   - name: "Demos & Spectacles"
     description: "Things built with Boat that are worth watching."
   - name: "Adjacent"
-    description: "Self-hosted alternatives and cross-platform comparisons."
+    description: "Third-party reviews and explainers of Boat."
 badges:
   - "[![CI](https://github.com/nikolas-sapa/awesome-boat/actions/workflows/ci.yml/badge.svg)](https://github.com/nikolas-sapa/awesome-boat/actions/workflows/ci.yml)"
   - "[![Link check](https://github.com/nikolas-sapa/awesome-boat/actions/workflows/link-check.yml/badge.svg)](https://github.com/nikolas-sapa/awesome-boat/actions/workflows/link-check.yml)"

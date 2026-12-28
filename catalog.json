@@ -57,12 +57,12 @@
     },
     {
       "name": "Adjacent",
-      "description": "Self-hosted alternatives and cross-platform comparisons."
+      "description": "Third-party reviews and explainers of Boat."
     }
   ],
   "counts": {
     "total": 91,
-    "active": 89
+    "active": 86
   },
   "entries": [
     {
@@ -456,7 +456,7 @@
       "link": "https://github.com/starslingdev/hpc-sandbox-benchmarks",
       "author": "starslingdev",
       "author_link": "https://github.com/starslingdev",
-      "active": true,
+      "active": false,
       "date_added": "2026-12-18",
       "description": "Cross-provider sandbox benchmark suite with a public leaderboard",
       "primitives": []
@@ -469,7 +469,7 @@
       "link": "https://ci-router.com/providers",
       "author": "goooums",
       "author_link": null,
-      "active": true,
+      "active": false,
       "date_added": "2026-12-18",
       "description": "Third-party CI/sandbox provider rankings",
       "primitives": []
@@ -819,7 +819,7 @@
       "link": "https://github.com/Microck/raft",
       "author": "Microck",
       "author_link": "https://github.com/Microck",
-      "active": true,
+      "active": false,
       "date_added": "2026-12-18",
       "description": "Self-hosted open-source Boat alternative (Incus), snapshots+forks parity",
       "primitives": [

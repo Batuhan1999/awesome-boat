@@ -55,11 +55,9 @@ Active entries as of 2026-12-28. Source of truth: resources.csv.
 - ci-nix-builder | boat-nix-builder | - | https://github.com/AlecDusheck/boat-nix-builder | - | On-demand Nix remote builder on a Boat sandbox
 - ci-boat-skill | boat-skill | - | https://github.com/barisgit/boat-skill | fork,snapshot | Agent skill: builds/tests on VMs forked from a warm snapshot
 - ci-boatkite | boatkite | - | https://github.com/gabrielvfonseca/boatkite | - | Buildkite watcher: fresh Boat VM per job
-- ci-router | ci-router.com | - | https://ci-router.com/providers | - | Third-party CI/sandbox provider rankings
 - ci-dinghy | dinghy | - | https://github.com/magndotcc/dinghy | - | Ephemeral GitHub Actions runners on Boat VMs
 - ci-diorama | Diorama | - | https://github.com/SunkenInTime/diorama | snapshot | Minecraft-mod project runs its whole game-test suite on Boat VMs (CPU rendering); warm snapshot per node and parallel VMs
 - ci-e2e-boat | e2e-boat | - | https://github.com/forever8896/e2e-boat | - | Run e2e web tests in Chrome on a Boat sandbox, including against localhost. A browser provider for e2e.
-- ci-hpc | hpc-sandbox-benchmarks | - | https://github.com/starslingdev/hpc-sandbox-benchmarks | - | Cross-provider sandbox benchmark suite with a public leaderboard
 - ci-test-broker | test-broker | - | https://github.com/airstack/test-broker | - | Coordinates test runs across Boat/VPS/local
 - measure-minute-gap | boat-minute-gap | Measurement studies | https://github.com/nikolas-sapa/boat-minute-gap | fork,snapshot | Black-box measurement: Boat sandbox forks are seconds-stale disk snapshots; the minute-scale effect is fork availability, not data staleness
 - measure-forkatlas | forkatlas | Measurement studies | https://github.com/nikolas-sapa/forkatlas | fork | Measured study: fork a broken sandbox into identical universes, race parallel coding agents, verify in clean forks; open harness + data
@@ -114,6 +112,5 @@ Active entries as of 2026-12-28. Source of truth: resources.csv.
 
 ## Adjacent
 
-- adjacent-raft | raft | - | https://github.com/Microck/raft | snapshot,fork | Self-hosted open-source Boat alternative (Incus), snapshots+forks parity
 - adjacent-review | Boat setup review (video) | Coverage | https://www.youtube.com/watch?v=9cIpRtBzrwI | - | Third-party setup and honest review: a cloud computer for Claude Code and Codex
 - adjacent-useago | useago explainer | Coverage | https://www.useago.com/blog/boat-dev-agent-sandbox-vm/ | - | Blog explainer: running background agents on boat.dev — pricing and VMs

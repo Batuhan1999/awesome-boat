@@ -33,12 +33,12 @@ Primitive tags, used only when the entry itself names them:
 - [Official](#official) — 13
 - [Fleet Managers & Desktops](#fleet-managers--desktops) — 14
 - [Harness & Chat Plugins](#harness--chat-plugins) — 12
-- [CI & Testing](#ci--testing) — 11
+- [CI & Testing](#ci--testing) — 9
 - [Persistence & Lifecycle](#persistence--lifecycle) — 6
 - [SDKs & Observability](#sdks--observability) — 9
 - [Platform Integrations](#platform-integrations) — 15
 - [Demos & Spectacles](#demos--spectacles) — 6
-- [Adjacent](#adjacent) — 3
+- [Adjacent](#adjacent) — 2
 
 ---
 
@@ -109,11 +109,9 @@ _Ephemeral runners, test fan-out, and measurement of the platform._
 - [boat-nix-builder](https://github.com/AlecDusheck/boat-nix-builder) — On-demand Nix remote builder on a Boat sandbox
 - [boat-skill](https://github.com/barisgit/boat-skill) — Agent skill: builds/tests on VMs forked from a warm snapshot `fork` `snapshot`
 - [boatkite](https://github.com/gabrielvfonseca/boatkite) — Buildkite watcher: fresh Boat VM per job
-- [ci-router.com](https://ci-router.com/providers) — Third-party CI/sandbox provider rankings
 - [dinghy](https://github.com/magndotcc/dinghy) — Ephemeral GitHub Actions runners on Boat VMs
 - [Diorama](https://github.com/SunkenInTime/diorama) — Minecraft-mod project runs its whole game-test suite on Boat VMs (CPU rendering); warm snapshot per node and parallel VMs `snapshot`
 - [e2e-boat](https://github.com/forever8896/e2e-boat) — Run e2e web tests in Chrome on a Boat sandbox, including against localhost. A browser provider for e2e.
-- [hpc-sandbox-benchmarks](https://github.com/starslingdev/hpc-sandbox-benchmarks) — Cross-provider sandbox benchmark suite with a public leaderboard
 - [test-broker](https://github.com/airstack/test-broker) — Coordinates test runs across Boat/VPS/local
 
 ### Measurement studies
@@ -185,9 +183,7 @@ _Things built with Boat that are worth watching._
 
 ## Adjacent
 
-_Self-hosted alternatives and cross-platform comparisons._
-
-- [raft](https://github.com/Microck/raft) — Self-hosted open-source Boat alternative (Incus), snapshots+forks parity `snapshot` `fork`
+_Third-party reviews and explainers of Boat._
 
 ### Coverage
 
@@ -198,4 +194,4 @@ _Self-hosted alternatives and cross-platform comparisons._
 
 **Adding something?** Open a [resource issue](https://github.com/nikolas-sapa/awesome-boat/issues/new?template=recommend-resource.yml) or a PR. One line on what it does and a link is enough. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-<sub>Descriptions are the authors' own, compressed. Snapshot discipline: stats quoted per-entry carry their capture date. 89 active entries. Last render: 2026-12-18.</sub>
+<sub>Descriptions are the authors' own, compressed. Snapshot discipline: stats quoted per-entry carry their capture date. 86 active entries. Last render: 2026-12-18.</sub>
