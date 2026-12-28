@@ -17,7 +17,7 @@ jobs:
       - run: pip install pytest pyyaml
       - name: pytest
         run: python -m pytest tests/ -q
-      - name: README render dry-run
+      - name: generated files dry-run
         run: |
           python3 generate_readme.py
           python3 generate_readme.py --check

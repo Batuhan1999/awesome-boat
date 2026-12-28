@@ -1,16 +1,27 @@
 name: Recommend a resource
 description: Suggest a Boat-ecosystem project, skill, or post for the list
-title: "[resource] <name>"
-labels: ["resource"]
+title: "[resource] "
+labels: ["resource", "help wanted"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Add one public project that runs on, targets, or measures boat.dev sandboxes, VMs, or agents.
+        A maintainer or another contributor can turn a complete issue into a `resources.csv` row.
   - type: input
     id: name
-    attributes: { label: Name, description: "Project or post name" }
-    validations: { required: true }
+    attributes:
+      label: Name
+      description: Project or post name
+    validations:
+      required: true
   - type: input
     id: link
-    attributes: { label: Link, description: "URL (GitHub repo, post, site)" }
-    validations: { required: true }
+    attributes:
+      label: Link
+      description: Public URL (GitHub repo, package, post, or site)
+    validations:
+      required: true
   - type: dropdown
     id: category
     attributes:
@@ -19,17 +30,45 @@ body:
         - Official
         - Fleet Managers & Desktops
         - Harness & Chat Plugins
-        - CI, Testing & Benchmarks
+        - CI & Testing
         - Persistence & Lifecycle
-        - SDKs, MCP & Observability
+        - SDKs & Observability
         - Platform Integrations
         - Demos & Spectacles
         - Adjacent
-    validations: { required: true }
+    validations:
+      required: true
   - type: textarea
     id: description
-    attributes: { label: What it does, description: "One or two lines, in the author's own words" }
-    validations: { required: true }
+    attributes:
+      label: What it does
+      description: One or two lines, in the author's own words. No marketing adjectives.
+    validations:
+      required: true
   - type: input
     id: author
-    attributes: { label: Author / handle, description: "Who built it" }
+    attributes:
+      label: Author / handle
+      description: Who built it
+  - type: checkboxes
+    id: primitives
+    attributes:
+      label: Primitives named by the project
+      description: Check only the tags the project's own README or docs name.
+      options:
+        - label: snapshot
+        - label: fork
+        - label: resume
+        - label: agent
+        - label: usage
+        - label: api
+        - label: webhooks
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The link is public and currently works
+          required: true
+        - label: The project is about boat.dev, not an unrelated boat, harbour, or game
+          required: true

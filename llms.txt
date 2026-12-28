@@ -1,0 +1,33 @@
+# awesome-boat
+
+> Curated list of the Boat (boat.dev) ecosystem: official surfaces and public projects that run on, target, or measure Boat sandboxes.
+
+Read catalog.json for structured entries. Do not scrape the README when the catalog is available.
+Edit resources.csv, then run `python3 generate_readme.py`. Do not edit README.md by hand.
+
+## Agent files
+
+- [catalog.json](https://raw.githubusercontent.com/nikolas-sapa/awesome-boat/main/catalog.json): every registry row, including inactive entries
+- [llms-full.txt](https://raw.githubusercontent.com/nikolas-sapa/awesome-boat/main/llms-full.txt): active entries grouped by category
+- [AGENTS.md](https://github.com/nikolas-sapa/awesome-boat/blob/main/AGENTS.md): rules for agents that add or correct entries
+- [CONTRIBUTING.md](https://github.com/nikolas-sapa/awesome-boat/blob/main/CONTRIBUTING.md): human contribution path
+
+## Official Boat docs for agents
+
+- [Boat docs llms.txt](https://docs.boat.dev/llms.txt)
+- [Boat docs MCP](https://docs.boat.dev/mcp)
+- [Use Boat from a coding agent](https://docs.boat.dev/ai-tools)
+
+## Categories
+
+- Official: 13
+- Fleet Managers & Desktops: 14
+- Harness & Chat Plugins: 12
+- CI & Testing: 11
+- Persistence & Lifecycle: 6
+- SDKs & Observability: 9
+- Platform Integrations: 16
+- Demos & Spectacles: 6
+- Adjacent: 3
+
+Active entries: 90. Rendered: 2026-12-28.

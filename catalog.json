@@ -1,0 +1,1345 @@
+{
+  "name": "awesome-boat",
+  "homepage": "https://github.com/nikolas-sapa/awesome-boat",
+  "updated": "2026-12-28",
+  "source": "resources.csv",
+  "license": "CC-BY-4.0",
+  "primitives": {
+    "snapshot": "saved disk state",
+    "fork": "copy a sandbox from a snapshot",
+    "resume": "stop and start the same sandbox",
+    "agent": "runs or drives a coding agent",
+    "usage": "cost, spend, or limits",
+    "api": "HTTP API, SDK, or CLI",
+    "webhooks": "inbound event callbacks"
+  },
+  "allowed_primitives": [
+    "snapshot",
+    "fork",
+    "resume",
+    "agent",
+    "usage",
+    "api",
+    "webhooks"
+  ],
+  "categories": [
+    {
+      "name": "Official",
+      "description": "Maintained by the Boat team (ariana-dot-dev)."
+    },
+    {
+      "name": "Fleet Managers & Desktops",
+      "description": "Run and watch many agent sandboxes from one place."
+    },
+    {
+      "name": "Harness & Chat Plugins",
+      "description": "Editors, terminals and chat clients that drive Boat sandboxes."
+    },
+    {
+      "name": "CI & Testing",
+      "description": "Ephemeral runners, test fan-out, and measurement of the platform."
+    },
+    {
+      "name": "Persistence & Lifecycle",
+      "description": "Keeping processes alive, resizing, sleeping, waking."
+    },
+    {
+      "name": "SDKs & Observability",
+      "description": "Client libraries, protocol bridges, dashboards."
+    },
+    {
+      "name": "Platform Integrations",
+      "description": "Boat as a first-class provider inside other products."
+    },
+    {
+      "name": "Demos & Spectacles",
+      "description": "Things built with Boat that are worth watching."
+    },
+    {
+      "name": "Adjacent",
+      "description": "Self-hosted alternatives and cross-platform comparisons."
+    }
+  ],
+  "counts": {
+    "total": 91,
+    "active": 90
+  },
+  "entries": [
+    {
+      "id": "official-optibox",
+      "name": "optibox",
+      "category": "Official",
+      "subcategory": null,
+      "link": "https://github.com/ariana-dot-dev/optibox",
+      "author": "Boat",
+      "author_link": "https://github.com/ariana-dot-dev",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Orchestration for consumer agents: instant shared response while a private sandbox starts/resumes; hands work to agents shipped in the sandbox",
+      "primitives": [
+        "resume",
+        "agent"
+      ]
+    },
+    {
+      "id": "official-agent-server",
+      "name": "agent-server",
+      "category": "Official",
+      "subcategory": null,
+      "link": "https://github.com/ariana-dot-dev/agent-server",
+      "author": "Boat",
+      "author_link": "https://github.com/ariana-dot-dev",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "The sandbox agent, CLI and SDK releases",
+      "primitives": [
+        "agent",
+        "api"
+      ]
+    },
+    {
+      "id": "official-boat-convex",
+      "name": "boat-convex",
+      "category": "Official",
+      "subcategory": null,
+      "link": "https://github.com/ariana-dot-dev/boat-convex",
+      "author": "Boat",
+      "author_link": "https://github.com/ariana-dot-dev",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Boat sandboxes (full root Linux VMs) as a Convex component",
+      "primitives": []
+    },
+    {
+      "id": "official-battleships",
+      "name": "battleships",
+      "category": "Official",
+      "subcategory": null,
+      "link": "https://github.com/ariana-dot-dev/battleships",
+      "author": "Boat",
+      "author_link": "https://github.com/ariana-dot-dev",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Official comparison of cloud sandbox/VM platforms for agents",
+      "primitives": []
+    },
+    {
+      "id": "official-eve-box",
+      "name": "eve-box",
+      "category": "Official",
+      "subcategory": null,
+      "link": "https://github.com/ariana-dot-dev/eve-box",
+      "author": "Boat",
+      "author_link": "https://github.com/ariana-dot-dev",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Adapter for the eve environment framework",
+      "primitives": []
+    },
+    {
+      "id": "official-harbor-box",
+      "name": "harbor-box",
+      "category": "Official",
+      "subcategory": null,
+      "link": "https://github.com/ariana-dot-dev/harbor-box",
+      "author": "Boat",
+      "author_link": "https://github.com/ariana-dot-dev",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Adapter for the harbor environment framework",
+      "primitives": []
+    },
+    {
+      "id": "official-skills",
+      "name": "cloud-sandbox-vm-skills",
+      "category": "Official",
+      "subcategory": null,
+      "link": "https://github.com/ariana-dot-dev/cloud-sandbox-vm-skills",
+      "author": "Boat",
+      "author_link": "https://github.com/ariana-dot-dev",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Agent skills that rank Boat on skills.sh",
+      "primitives": []
+    },
+    {
+      "id": "official-blog",
+      "name": "Boat blog",
+      "category": "Official",
+      "subcategory": null,
+      "link": "https://boat.dev/blog",
+      "author": "Boat",
+      "author_link": "https://boat.dev",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Canonical writeups: CPU fleets vs rented GPUs, a game QA'd across 1000+ VMs, the OpenFactory issue-to-PR factory, the provider integration benchmark",
+      "primitives": []
+    },
+    {
+      "id": "official-docs",
+      "name": "Boat docs",
+      "category": "Official",
+      "subcategory": null,
+      "link": "https://docs.boat.dev",
+      "author": "Boat",
+      "author_link": "https://boat.dev",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Platform documentation: snapshots, fork, integrated agents, limits, API",
+      "primitives": []
+    },
+    {
+      "id": "fleet-flotilla",
+      "name": "flotilla",
+      "category": "Fleet Managers & Desktops",
+      "subcategory": null,
+      "link": "https://github.com/joseph-lozano/flotilla",
+      "author": "joseph-lozano",
+      "author_link": "https://github.com/joseph-lozano",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Mac/Linux app: fleet of Claude Code threads, each in its own Boat VM; idle stop, wake on message, prompt to merged PR",
+      "primitives": [
+        "resume"
+      ]
+    },
+    {
+      "id": "fleet-supercomputer",
+      "name": "supercomputer",
+      "category": "Fleet Managers & Desktops",
+      "subcategory": null,
+      "link": "https://github.com/monotykamary/supercomputer",
+      "author": "monotykamary",
+      "author_link": "https://github.com/monotykamary",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Job runner over a warm Boat VM pool; RunPod for GPU, Modal fallback",
+      "primitives": []
+    },
+    {
+      "id": "fleet-t3fleet",
+      "name": "t3fleet",
+      "category": "Fleet Managers & Desktops",
+      "subcategory": null,
+      "link": "https://github.com/flemzord/t3fleet",
+      "author": "flemzord",
+      "author_link": "https://github.com/flemzord",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Go daemon pairing T3 Code with workers on Boat or Namespace",
+      "primitives": []
+    },
+    {
+      "id": "fleet-t3boat",
+      "name": "t3boat",
+      "category": "Fleet Managers & Desktops",
+      "subcategory": null,
+      "link": "https://github.com/trevize-dev/t3boat",
+      "author": "trevize-dev",
+      "author_link": "https://github.com/trevize-dev",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "MCP server: T3 Code orchestrator boots Boat sandboxes for subagents, idle-reaper cleanup",
+      "primitives": []
+    },
+    {
+      "id": "fleet-tender",
+      "name": "tender",
+      "category": "Fleet Managers & Desktops",
+      "subcategory": null,
+      "link": "https://github.com/leynier/tender",
+      "author": "leynier",
+      "author_link": "https://github.com/leynier",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Sleep-aware: pay only while agents work",
+      "primitives": [
+        "resume"
+      ]
+    },
+    {
+      "id": "fleet-boatparty",
+      "name": "boatparty",
+      "category": "Fleet Managers & Desktops",
+      "subcategory": null,
+      "link": "https://github.com/amxv/boatparty",
+      "author": "amxv",
+      "author_link": "https://github.com/amxv",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Code locally, test remotely: builds/tests/dev servers on warm sandboxes",
+      "primitives": []
+    },
+    {
+      "id": "fleet-zuse",
+      "name": "zuse",
+      "category": "Fleet Managers & Desktops",
+      "subcategory": null,
+      "link": "https://github.com/swarajbachu/zuse",
+      "author": "swarajbachu",
+      "author_link": "https://github.com/swarajbachu",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Chat-first desktop app for coding agents; migrated its agent cloud hosting to Boat",
+      "primitives": []
+    },
+    {
+      "id": "plugin-bb-boat",
+      "name": "bb-plugin-boat",
+      "category": "Harness & Chat Plugins",
+      "subcategory": null,
+      "link": "https://github.com/thelaggingway/bb-plugin-boat",
+      "author": "thelaggingway",
+      "author_link": "https://github.com/thelaggingway",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "bb machine-provider: forks a base box per thread as a disposable runner",
+      "primitives": [
+        "fork"
+      ]
+    },
+    {
+      "id": "plugin-t3-sandboxes",
+      "name": "t3-sandboxes",
+      "category": "Harness & Chat Plugins",
+      "subcategory": null,
+      "link": "https://github.com/digitalxero/t3-sandboxes",
+      "author": "digitalxero",
+      "author_link": "https://github.com/digitalxero",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "T3 Code plugin: Docker + Boat providers, snapshots + credential environments",
+      "primitives": [
+        "snapshot"
+      ]
+    },
+    {
+      "id": "plugin-bb-boat-2",
+      "name": "bb-boat",
+      "category": "Harness & Chat Plugins",
+      "subcategory": null,
+      "link": "https://github.com/ai-ecoverse/bb-boat",
+      "author": "ai-ecoverse",
+      "author_link": "https://github.com/ai-ecoverse",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "bb threads, each on a fresh Boat VM",
+      "primitives": []
+    },
+    {
+      "id": "plugin-orca",
+      "name": "orca-boat-sandbox",
+      "category": "Harness & Chat Plugins",
+      "subcategory": null,
+      "link": "https://github.com/codeious/orca-boat-sandbox",
+      "author": "codeious",
+      "author_link": "https://github.com/codeious",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Orca plugin: workspace-per-sandbox, shared team tool snapshots",
+      "primitives": [
+        "snapshot"
+      ]
+    },
+    {
+      "id": "plugin-herdr-sandbox",
+      "name": "herdr-boat-sandbox",
+      "category": "Harness & Chat Plugins",
+      "subcategory": null,
+      "link": "https://github.com/dmnkgrc/herdr-boat-sandbox",
+      "author": "dmnkgrc",
+      "author_link": "https://github.com/dmnkgrc",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "herdr terminal-pane plugin",
+      "primitives": []
+    },
+    {
+      "id": "plugin-herdr-machines",
+      "name": "herdr-boat-machines",
+      "category": "Harness & Chat Plugins",
+      "subcategory": null,
+      "link": "https://github.com/d4rm5/herdr-boat-machines",
+      "author": "d4rm5",
+      "author_link": "https://github.com/d4rm5",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "herdr terminal-pane plugin (machines)",
+      "primitives": []
+    },
+    {
+      "id": "plugin-boat-acp",
+      "name": "boat-acp",
+      "category": "Harness & Chat Plugins",
+      "subcategory": null,
+      "link": "https://github.com/srt54558/boat-acp",
+      "author": "srt54558",
+      "author_link": "https://github.com/srt54558",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "ACP/MCP bridges to sandboxes and their built-in agents",
+      "primitives": []
+    },
+    {
+      "id": "plugin-kimi",
+      "name": "kimi-box-plugin",
+      "category": "Harness & Chat Plugins",
+      "subcategory": null,
+      "link": "https://github.com/ariana-dot-dev/kimi-box-plugin",
+      "author": "Boat",
+      "author_link": "https://github.com/ariana-dot-dev",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Official Kimi Code plugin: 18 skills + slash commands",
+      "primitives": []
+    },
+    {
+      "id": "ci-boatkite",
+      "name": "boatkite",
+      "category": "CI & Testing",
+      "subcategory": null,
+      "link": "https://github.com/gabrielvfonseca/boatkite",
+      "author": "gabrielvfonseca",
+      "author_link": "https://github.com/gabrielvfonseca",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Buildkite watcher: fresh Boat VM per job",
+      "primitives": []
+    },
+    {
+      "id": "ci-dinghy",
+      "name": "dinghy",
+      "category": "CI & Testing",
+      "subcategory": null,
+      "link": "https://github.com/magndotcc/dinghy",
+      "author": "magndotcc",
+      "author_link": "https://github.com/magndotcc",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Ephemeral GitHub Actions runners on Boat VMs",
+      "primitives": []
+    },
+    {
+      "id": "ci-boat-skill",
+      "name": "boat-skill",
+      "category": "CI & Testing",
+      "subcategory": null,
+      "link": "https://github.com/barisgit/boat-skill",
+      "author": "barisgit",
+      "author_link": "https://github.com/barisgit",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Agent skill: builds/tests on VMs forked from a warm snapshot",
+      "primitives": [
+        "fork",
+        "snapshot"
+      ]
+    },
+    {
+      "id": "ci-test-broker",
+      "name": "test-broker",
+      "category": "CI & Testing",
+      "subcategory": null,
+      "link": "https://github.com/airstack/test-broker",
+      "author": "airstack",
+      "author_link": "https://github.com/airstack",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Coordinates test runs across Boat/VPS/local",
+      "primitives": []
+    },
+    {
+      "id": "ci-hpc",
+      "name": "hpc-sandbox-benchmarks",
+      "category": "CI & Testing",
+      "subcategory": null,
+      "link": "https://github.com/starslingdev/hpc-sandbox-benchmarks",
+      "author": "starslingdev",
+      "author_link": "https://github.com/starslingdev",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Cross-provider sandbox benchmark suite with a public leaderboard",
+      "primitives": []
+    },
+    {
+      "id": "ci-router",
+      "name": "ci-router.com",
+      "category": "CI & Testing",
+      "subcategory": null,
+      "link": "https://ci-router.com/providers",
+      "author": "goooums",
+      "author_link": null,
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Third-party CI/sandbox provider rankings",
+      "primitives": []
+    },
+    {
+      "id": "measure-forkatlas",
+      "name": "forkatlas",
+      "category": "CI & Testing",
+      "subcategory": "Measurement studies",
+      "link": "https://github.com/nikolas-sapa/forkatlas",
+      "author": "Nikolas Sapalidis",
+      "author_link": "https://github.com/nikolas-sapa",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Measured study: fork a broken sandbox into identical universes, race parallel coding agents, verify in clean forks; open harness + data",
+      "primitives": [
+        "fork"
+      ]
+    },
+    {
+      "id": "persist-boat-keep",
+      "name": "boat-keep",
+      "category": "Persistence & Lifecycle",
+      "subcategory": null,
+      "link": "https://github.com/pcstyleorg/boat-keep",
+      "author": "pcstyleorg",
+      "author_link": "https://github.com/pcstyleorg",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "CRIU: keep running processes alive across fork, stop, reboot, resize",
+      "primitives": [
+        "fork",
+        "resume"
+      ]
+    },
+    {
+      "id": "persist-theseus",
+      "name": "theseus",
+      "category": "Persistence & Lifecycle",
+      "subcategory": null,
+      "link": "https://github.com/handlemotion/theseus",
+      "author": "handemotion",
+      "author_link": "https://github.com/handlemotion",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Autoscaler: in-sandbox memory watcher, stop-resume at a different size",
+      "primitives": [
+        "resume"
+      ]
+    },
+    {
+      "id": "persist-boat-nap",
+      "name": "boat-nap",
+      "category": "Persistence & Lifecycle",
+      "subcategory": null,
+      "link": "https://github.com/Hexay/boat-nap",
+      "author": "Hexay",
+      "author_link": "https://github.com/Hexay",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Idle auto-stop + SSH wake-on-connect",
+      "primitives": [
+        "resume"
+      ]
+    },
+    {
+      "id": "persist-boat-build",
+      "name": "boat-build",
+      "category": "Persistence & Lifecycle",
+      "subcategory": null,
+      "link": "https://github.com/Hexay/boat-build",
+      "author": "Hexay",
+      "author_link": "https://github.com/Hexay",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Dockerfile to saved snapshot with step cache",
+      "primitives": [
+        "snapshot"
+      ]
+    },
+    {
+      "id": "persist-boat-estimate",
+      "name": "boat-estimate",
+      "category": "Persistence & Lifecycle",
+      "subcategory": null,
+      "link": "https://github.com/Hexay/boat-estimate",
+      "author": "Hexay",
+      "author_link": "https://github.com/Hexay",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Cost estimator for Claude Code sessions",
+      "primitives": [
+        "usage"
+      ]
+    },
+    {
+      "id": "persist-portside",
+      "name": "portside",
+      "category": "Persistence & Lifecycle",
+      "subcategory": null,
+      "link": "https://github.com/Chinmay-KB/portside",
+      "author": "Chinmay-KB",
+      "author_link": "https://github.com/Chinmay-KB",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Cloud Android emulator on Boat",
+      "primitives": []
+    },
+    {
+      "id": "sdk-boat-sdk",
+      "name": "boat-sdk",
+      "category": "SDKs & Observability",
+      "subcategory": null,
+      "link": "https://github.com/voxgig-sdk/boat-sdk",
+      "author": "voxgig-sdk",
+      "author_link": "https://github.com/voxgig-sdk",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Unofficial SDKs in 6 languages + CLI + MCP server",
+      "primitives": [
+        "api"
+      ]
+    },
+    {
+      "id": "sdk-client-rs",
+      "name": "boat-client-rs",
+      "category": "SDKs & Observability",
+      "subcategory": null,
+      "link": "https://github.com/nessalabs/boat-client-rs",
+      "author": "nessalabs",
+      "author_link": "https://github.com/nessalabs",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Async Rust client",
+      "primitives": [
+        "api"
+      ]
+    },
+    {
+      "id": "sdk-sdk-rs",
+      "name": "boat-sdk-rs",
+      "category": "SDKs & Observability",
+      "subcategory": null,
+      "link": "https://github.com/caelurium/boat-sdk-rs",
+      "author": "caelurium",
+      "author_link": "https://github.com/caelurium",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Rust SDK",
+      "primitives": [
+        "api"
+      ]
+    },
+    {
+      "id": "sdk-cli-rs",
+      "name": "boat-cli-rs",
+      "category": "SDKs & Observability",
+      "subcategory": null,
+      "link": "https://github.com/caelurium/boat-cli-rs",
+      "author": "caelurium",
+      "author_link": "https://github.com/caelurium",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Independent Rust CLI",
+      "primitives": [
+        "api"
+      ]
+    },
+    {
+      "id": "sdk-boat-mcp",
+      "name": "boat-mcp",
+      "category": "SDKs & Observability",
+      "subcategory": null,
+      "link": "https://github.com/amitray007/boat-mcp",
+      "author": "amitray007",
+      "author_link": "https://github.com/amitray007",
+      "active": false,
+      "date_added": "2026-12-18",
+      "description": "MCP server wrapping the Boat API",
+      "primitives": [
+        "api"
+      ]
+    },
+    {
+      "id": "sdk-1claw",
+      "name": "1claw-boat",
+      "category": "SDKs & Observability",
+      "subcategory": "Security",
+      "link": "https://github.com/1clawAI/1claw-boat",
+      "author": "1clawAI",
+      "author_link": "https://github.com/1clawAI",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Key-vault layer: redacts echoed secrets, hash-chained audit log, prompt-injection screening",
+      "primitives": []
+    },
+    {
+      "id": "sdk-dashboard",
+      "name": "boat-dashboard",
+      "category": "SDKs & Observability",
+      "subcategory": "Observability",
+      "link": "https://github.com/chebykinn/boat-dashboard",
+      "author": "chebykinn",
+      "author_link": "https://github.com/chebykinn",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Live spend/limits dashboard, SSE streaming",
+      "primitives": [
+        "usage"
+      ]
+    },
+    {
+      "id": "sdk-fleet",
+      "name": "boat-fleet",
+      "category": "SDKs & Observability",
+      "subcategory": "Observability",
+      "link": "https://github.com/alecharmon/boat-fleet",
+      "author": "alecharmon",
+      "author_link": "https://github.com/alecharmon",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Pixel-art TUI for sandbox fleets",
+      "primitives": []
+    },
+    {
+      "id": "sdk-menubar",
+      "name": "boat-menubar",
+      "category": "SDKs & Observability",
+      "subcategory": "Observability",
+      "link": "https://github.com/amxv/boat-menubar",
+      "author": "amxv",
+      "author_link": "https://github.com/amxv",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "macOS wallet/sandbox menubar",
+      "primitives": []
+    },
+    {
+      "id": "int-openclaw",
+      "name": "openclaw",
+      "category": "Platform Integrations",
+      "subcategory": null,
+      "link": "https://github.com/openclaw/openclaw",
+      "author": "openclaw",
+      "author_link": "https://github.com/openclaw",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Agent framework with first-party Boat support (docs/install/boat.md)",
+      "primitives": []
+    },
+    {
+      "id": "int-notte",
+      "name": "notte",
+      "category": "Platform Integrations",
+      "subcategory": null,
+      "link": "https://github.com/nottelabs/notte",
+      "author": "nottelabs",
+      "author_link": "https://github.com/nottelabs",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Agent framework with Boat examples (examples/boat/)",
+      "primitives": []
+    },
+    {
+      "id": "int-agentenv",
+      "name": "agentenv-framework",
+      "category": "Platform Integrations",
+      "subcategory": null,
+      "link": "https://github.com/scaleapi/agentenv-framework/pull/376",
+      "author": "scaleapi",
+      "author_link": "https://github.com/scaleapi",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Boat as a managed sandbox provider in Scale's agent-environment eval framework",
+      "primitives": []
+    },
+    {
+      "id": "int-omnigent",
+      "name": "omnigent",
+      "category": "Platform Integrations",
+      "subcategory": null,
+      "link": "https://github.com/omnigent-ai/omnigent",
+      "author": "omnigent-ai",
+      "author_link": "https://github.com/omnigent-ai",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Boat provider support (PR #9873)",
+      "primitives": []
+    },
+    {
+      "id": "demo-game",
+      "name": "Siege of the Citadel",
+      "category": "Demos & Spectacles",
+      "subcategory": null,
+      "link": "https://boat.dev/game",
+      "author": "Boat",
+      "author_link": "https://boat.dev",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Official: an agent playtested, QA'd and filmed a full game across 1000+ VMs",
+      "primitives": []
+    },
+    {
+      "id": "demo-shakedown",
+      "name": "shakedown",
+      "category": "Demos & Spectacles",
+      "subcategory": null,
+      "link": "https://github.com/conrs/shakedown",
+      "author": "conrs",
+      "author_link": "https://github.com/conrs",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "AI playtesting crews for web games on Boat desktops",
+      "primitives": []
+    },
+    {
+      "id": "demo-sea-trial",
+      "name": "sea-trial",
+      "category": "Demos & Spectacles",
+      "subcategory": null,
+      "link": "https://github.com/Chinteyley/sea-trial",
+      "author": "Chinteyley",
+      "author_link": "https://github.com/Chinteyley",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Agent stress-tests a startup's site claims in its own sandbox",
+      "primitives": []
+    },
+    {
+      "id": "demo-ooz-doom",
+      "name": "ooz-doom",
+      "category": "Demos & Spectacles",
+      "subcategory": null,
+      "link": "https://github.com/jb41/ooz-doom",
+      "author": "jb41",
+      "author_link": "https://github.com/jb41",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Doom-style demo on sandboxes",
+      "primitives": []
+    },
+    {
+      "id": "adjacent-raft",
+      "name": "raft",
+      "category": "Adjacent",
+      "subcategory": null,
+      "link": "https://github.com/Microck/raft",
+      "author": "Microck",
+      "author_link": "https://github.com/Microck",
+      "active": true,
+      "date_added": "2026-12-18",
+      "description": "Self-hosted open-source Boat alternative (Incus), snapshots+forks parity",
+      "primitives": [
+        "snapshot",
+        "fork"
+      ]
+    },
+    {
+      "id": "official-py-sdk",
+      "name": "boat-sdk (Python)",
+      "category": "Official",
+      "subcategory": null,
+      "link": "https://pypi.org/project/boat-sdk/",
+      "author": "Boat",
+      "author_link": "https://boat.dev",
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "Official Python SDK for the Boat Public API v1 — what Airflow builds on",
+      "primitives": [
+        "api"
+      ]
+    },
+    {
+      "id": "int-airflow",
+      "name": "Apache Airflow",
+      "category": "Platform Integrations",
+      "subcategory": null,
+      "link": "https://github.com/apache/airflow/blob/main/providers/common/ai/src/airflow/providers/common/ai/sandbox/boat.py",
+      "author": "Apache",
+      "author_link": "https://github.com/apache",
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "Official Airflow sandbox backend: agent commands run in Boat sandboxes via the official boat-sdk",
+      "primitives": [
+        "api"
+      ]
+    },
+    {
+      "id": "int-openbot",
+      "name": "OpenBot",
+      "category": "Platform Integrations",
+      "subcategory": null,
+      "link": "https://github.com/openbot-hub/openbot",
+      "author": "openbot-hub",
+      "author_link": "https://github.com/openbot-hub",
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "Local-first desktop for teams of AI agents; hosted account servers start from named Boat snapshot templates and use Boat webhooks",
+      "primitives": [
+        "snapshot",
+        "webhooks"
+      ]
+    },
+    {
+      "id": "int-suparagent",
+      "name": "Suparagent",
+      "category": "Platform Integrations",
+      "subcategory": null,
+      "link": "https://github.com/Anil-matcha/suparagent",
+      "author": "Anil-matcha",
+      "author_link": "https://github.com/Anil-matcha",
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "Open-source AI coworkers with isolated computers and approvals; hosted preview is BYO-Boat-key",
+      "primitives": [
+        "api"
+      ]
+    },
+    {
+      "id": "int-zeron",
+      "name": "Zeron",
+      "category": "Platform Integrations",
+      "subcategory": null,
+      "link": "https://github.com/zeronsh/zeron",
+      "author": "zeronsh",
+      "author_link": "https://github.com/zeronsh",
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "Native control plane for Claude Code/Codex/Cursor/Devin; Boat is the default sandbox provider",
+      "primitives": []
+    },
+    {
+      "id": "int-onecli",
+      "name": "OneCLI",
+      "category": "Platform Integrations",
+      "subcategory": null,
+      "link": "https://github.com/onecli/onecli",
+      "author": "onecli",
+      "author_link": "https://github.com/onecli",
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "Agent vault: API keys never enter the sandbox; works with sign-in-with-boat",
+      "primitives": []
+    },
+    {
+      "id": "int-open-inspect",
+      "name": "background-agents",
+      "category": "Platform Integrations",
+      "subcategory": null,
+      "link": "https://github.com/open-inspect/background-agents",
+      "author": "open-inspect",
+      "author_link": "https://github.com/open-inspect",
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "Open-source background-agents system; builds and prunes Boat base snapshots from a provider-neutral image bundle",
+      "primitives": [
+        "snapshot"
+      ]
+    },
+    {
+      "id": "int-alchemy",
+      "name": "Alchemy",
+      "category": "Platform Integrations",
+      "subcategory": null,
+      "link": "https://github.com/alchemy-run/alchemy",
+      "author": "alchemy-run",
+      "author_link": "https://github.com/alchemy-run",
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "Infrastructure-as-code framework with Boat sandboxes as a first-class resource (npm @alchemy.run/boat)",
+      "primitives": []
+    },
+    {
+      "id": "int-computesdk",
+      "name": "ComputeSDK boat adapter",
+      "category": "Platform Integrations",
+      "subcategory": null,
+      "link": "https://github.com/computesdk/computesdk/tree/main/packages/boat",
+      "author": "computesdk",
+      "author_link": "https://github.com/computesdk",
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "Official ComputeSDK adapter: Ubuntu sandboxes with streaming, named snapshots and preview URLs",
+      "primitives": [
+        "snapshot"
+      ]
+    },
+    {
+      "id": "int-beachside",
+      "name": "Beachside",
+      "category": "Platform Integrations",
+      "subcategory": null,
+      "link": "https://www.npmjs.com/package/@beachside/boat",
+      "author": "beachside-compute",
+      "author_link": "https://github.com/beachside-compute",
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "Compute platform's full-VM sandbox provider adapter for Boat",
+      "primitives": []
+    },
+    {
+      "id": "int-finalai",
+      "name": "Sandbox Router (boat)",
+      "category": "Platform Integrations",
+      "subcategory": null,
+      "link": "https://www.npmjs.com/package/@finalai/sandbox-router-boat",
+      "author": "finalai",
+      "author_link": null,
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "Boat provider for the Sandbox Router over the public REST API",
+      "primitives": [
+        "api"
+      ]
+    },
+    {
+      "id": "int-brain-kit",
+      "name": "brain-kit",
+      "category": "Platform Integrations",
+      "subcategory": null,
+      "link": "https://github.com/schlessera/brain-kit",
+      "author": "schlessera",
+      "author_link": "https://github.com/schlessera",
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "External compute provider: Boat sandboxes as a built-in transport (@schlessera/brain-compute-boat)",
+      "primitives": []
+    },
+    {
+      "id": "int-arkenos",
+      "name": "Arkenos",
+      "category": "Platform Integrations",
+      "subcategory": null,
+      "link": "https://arkenos.com/",
+      "author": "Arkenos",
+      "author_link": null,
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "Self-improving AI workspace: hundreds of isolated Boat sandboxes in parallel for agent swarms",
+      "primitives": []
+    },
+    {
+      "id": "fleet-t3fleet-rs",
+      "name": "t3fleet (Rust)",
+      "category": "Fleet Managers & Desktops",
+      "subcategory": null,
+      "link": "https://github.com/abaudhuin/t3fleet",
+      "author": "abaudhuin",
+      "author_link": "https://github.com/abaudhuin",
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "Minimal Rust control plane + CLI for managing Boat sandboxes with T3 Code",
+      "primitives": []
+    },
+    {
+      "id": "fleet-armada",
+      "name": "Armada",
+      "category": "Fleet Managers & Desktops",
+      "subcategory": null,
+      "link": "https://www.npmjs.com/package/@the-vibe-company/armada",
+      "author": "The-Vibe-Company",
+      "author_link": "https://github.com/The-Vibe-Company",
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "Launch Claude Code / Codex / OpenCode agents into Boat / Modal / Docker sandboxes from reusable goldens",
+      "primitives": [
+        "snapshot"
+      ]
+    },
+    {
+      "id": "fleet-flotilla-public",
+      "name": "flotilla-public",
+      "category": "Fleet Managers & Desktops",
+      "subcategory": null,
+      "link": "https://github.com/Rystic-Inc/flotilla-public",
+      "author": "Rystic-Inc",
+      "author_link": "https://github.com/Rystic-Inc",
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "Public source companion to flotilla: launch / steer / relay / watch coding agents in Boat sandboxes",
+      "primitives": []
+    },
+    {
+      "id": "ci-nix-builder",
+      "name": "boat-nix-builder",
+      "category": "CI & Testing",
+      "subcategory": null,
+      "link": "https://github.com/AlecDusheck/boat-nix-builder",
+      "author": "AlecDusheck",
+      "author_link": "https://github.com/AlecDusheck",
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "On-demand Nix remote builder on a Boat sandbox",
+      "primitives": []
+    },
+    {
+      "id": "ci-diorama",
+      "name": "Diorama",
+      "category": "CI & Testing",
+      "subcategory": null,
+      "link": "https://github.com/SunkenInTime/diorama",
+      "author": "SunkenInTime",
+      "author_link": "https://github.com/SunkenInTime",
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "Minecraft-mod project runs its whole game-test suite on Boat VMs (CPU rendering); warm snapshot per node and parallel VMs",
+      "primitives": [
+        "snapshot"
+      ]
+    },
+    {
+      "id": "skill-davidondrej",
+      "name": "davidondrej/skills — boat",
+      "category": "Harness & Chat Plugins",
+      "subcategory": "Agent skills",
+      "link": "https://github.com/davidondrej/skills",
+      "author": "davidondrej",
+      "author_link": "https://github.com/davidondrej",
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "Agent skill for managing Boat via API/CLI/SSH: provisioning, secrets, snapshots, stop/resume/fork",
+      "primitives": [
+        "fork",
+        "resume",
+        "snapshot"
+      ]
+    },
+    {
+      "id": "adjacent-review",
+      "name": "Boat setup review (video)",
+      "category": "Adjacent",
+      "subcategory": "Coverage",
+      "link": "https://www.youtube.com/watch?v=9cIpRtBzrwI",
+      "author": null,
+      "author_link": null,
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "Third-party setup and honest review: a cloud computer for Claude Code and Codex",
+      "primitives": []
+    },
+    {
+      "id": "adjacent-useago",
+      "name": "useago explainer",
+      "category": "Adjacent",
+      "subcategory": "Coverage",
+      "link": "https://www.useago.com/blog/boat-dev-agent-sandbox-vm/",
+      "author": "useago",
+      "author_link": null,
+      "active": true,
+      "date_added": "2026-12-19",
+      "description": "Blog explainer: running background agents on boat.dev — pricing and VMs",
+      "primitives": []
+    },
+    {
+      "id": "official-ts-sdk",
+      "name": "boat-sdk (TypeScript)",
+      "category": "Official",
+      "subcategory": null,
+      "link": "https://docs.boat.dev/sdks/overview",
+      "author": "Boat",
+      "author_link": "https://boat.dev",
+      "active": true,
+      "date_added": "2026-12-28",
+      "description": "Official TypeScript SDK for the Boat Public API v1 (@boatdev/sdk)",
+      "primitives": [
+        "api"
+      ]
+    },
+    {
+      "id": "official-agent-docs",
+      "name": "Use Boat from a coding agent",
+      "category": "Official",
+      "subcategory": "Agent surfaces",
+      "link": "https://docs.boat.dev/ai-tools",
+      "author": "Boat",
+      "author_link": "https://boat.dev",
+      "active": true,
+      "date_added": "2026-12-28",
+      "description": "How a coding agent drives Boat: CLI login, docs MCP, llms.txt, skills, and an AGENTS.md snippet",
+      "primitives": [
+        "agent"
+      ]
+    },
+    {
+      "id": "official-llms",
+      "name": "Boat docs llms.txt",
+      "category": "Official",
+      "subcategory": "Agent surfaces",
+      "link": "https://docs.boat.dev/llms.txt",
+      "author": "Boat",
+      "author_link": "https://boat.dev",
+      "active": true,
+      "date_added": "2026-12-28",
+      "description": "Machine-readable index of the Boat docs, one line per page",
+      "primitives": []
+    },
+    {
+      "id": "fleet-limani",
+      "name": "limani",
+      "category": "Fleet Managers & Desktops",
+      "subcategory": null,
+      "link": "https://github.com/nikolas-sapa/limani",
+      "author": "Nikolas Sapalidis",
+      "author_link": "https://github.com/nikolas-sapa",
+      "active": true,
+      "date_added": "2026-12-28",
+      "description": "Unofficial fleet control plane: admission control, kill-switch containment, recovery",
+      "primitives": []
+    },
+    {
+      "id": "fleet-boat-pool",
+      "name": "boat-pool",
+      "category": "Fleet Managers & Desktops",
+      "subcategory": null,
+      "link": "https://github.com/Thimorrow/boat-pool",
+      "author": "Thimorrow",
+      "author_link": "https://github.com/Thimorrow",
+      "active": true,
+      "date_added": "2026-12-28",
+      "description": "Run coding agents in parallel, each on its own Boat sandbox, and bring their changes back as Git patches. For T3 Code.",
+      "primitives": []
+    },
+    {
+      "id": "fleet-openfactory",
+      "name": "OpenFactory",
+      "category": "Fleet Managers & Desktops",
+      "subcategory": null,
+      "link": "https://github.com/kunalm2345/openfactory",
+      "author": "kunalm2345",
+      "author_link": "https://github.com/kunalm2345",
+      "active": true,
+      "date_added": "2026-12-28",
+      "description": "Issue-to-PR software factory featured on the Boat blog: triage, then build and review each change in separate sandbox forks",
+      "primitives": [
+        "fork",
+        "snapshot",
+        "resume"
+      ]
+    },
+    {
+      "id": "fleet-kifune",
+      "name": "kifune",
+      "category": "Fleet Managers & Desktops",
+      "subcategory": null,
+      "link": "https://github.com/Kiriketsuki/kifune",
+      "author": "Kiriketsuki",
+      "author_link": "https://github.com/Kiriketsuki",
+      "active": true,
+      "date_added": "2026-12-28",
+      "description": "Offload heavy work from T3 Code to boat.dev sandboxes. Rust CLI with a thin MCP layer.",
+      "primitives": []
+    },
+    {
+      "id": "plugin-bb-scheinriese",
+      "name": "bb-plugin-boat (scheinriese)",
+      "category": "Harness & Chat Plugins",
+      "subcategory": null,
+      "link": "https://github.com/scheinriese/bb-plugin-boat",
+      "author": "scheinriese",
+      "author_link": "https://github.com/scheinriese",
+      "active": true,
+      "date_added": "2026-12-28",
+      "description": "Send coding tasks from any chat to Claude Code or Codex in boat.dev cloud sandboxes, then review the pull requests they open.",
+      "primitives": []
+    },
+    {
+      "id": "plugin-boat-acp-air",
+      "name": "boat-acp (JetBrains Air)",
+      "category": "Harness & Chat Plugins",
+      "subcategory": null,
+      "link": "https://github.com/ignatov/boat-acp",
+      "author": "ignatov",
+      "author_link": "https://github.com/ignatov",
+      "active": true,
+      "date_added": "2026-12-28",
+      "description": "ACP bridge for Boat.dev cloud sandboxes: stream remote coding agents in JetBrains Air and other ACP clients",
+      "primitives": []
+    },
+    {
+      "id": "plugin-openchamber",
+      "name": "boat-openchamber",
+      "category": "Harness & Chat Plugins",
+      "subcategory": null,
+      "link": "https://github.com/fahimalizain/boat-openchamber",
+      "author": "fahimalizain",
+      "author_link": "https://github.com/fahimalizain",
+      "active": true,
+      "date_added": "2026-12-28",
+      "description": "Manage boat.dev cloud sandboxes from OpenChamber's Work Status panel.",
+      "primitives": []
+    },
+    {
+      "id": "ci-e2e-boat",
+      "name": "e2e-boat",
+      "category": "CI & Testing",
+      "subcategory": null,
+      "link": "https://github.com/forever8896/e2e-boat",
+      "author": "forever8896",
+      "author_link": "https://github.com/forever8896",
+      "active": true,
+      "date_added": "2026-12-28",
+      "description": "Run e2e web tests in Chrome on a Boat sandbox, including against localhost. A browser provider for e2e.",
+      "primitives": []
+    },
+    {
+      "id": "measure-minute-gap",
+      "name": "boat-minute-gap",
+      "category": "CI & Testing",
+      "subcategory": "Measurement studies",
+      "link": "https://github.com/nikolas-sapa/boat-minute-gap",
+      "author": "Nikolas Sapalidis",
+      "author_link": "https://github.com/nikolas-sapa",
+      "active": true,
+      "date_added": "2026-12-28",
+      "description": "Black-box measurement: Boat sandbox forks are seconds-stale disk snapshots; the minute-scale effect is fork availability, not data staleness",
+      "primitives": [
+        "fork",
+        "snapshot"
+      ]
+    },
+    {
+      "id": "sdk-executor",
+      "name": "executor-app-boat",
+      "category": "SDKs & Observability",
+      "subcategory": null,
+      "link": "https://github.com/balasivagn/executor-app-boat",
+      "author": "balasivagn",
+      "author_link": "https://github.com/balasivagn",
+      "active": true,
+      "date_added": "2026-12-28",
+      "description": "Executor app for Boat cloud sandboxes: curated tools, full OpenAPI v1 router, and live React dashboard",
+      "primitives": [
+        "api"
+      ]
+    },
+    {
+      "id": "demo-duck-sale",
+      "name": "Duck.Sale",
+      "category": "Demos & Spectacles",
+      "subcategory": null,
+      "link": "https://github.com/jacobwell/Duck.Sale",
+      "author": "jacobwell",
+      "author_link": "https://github.com/jacobwell",
+      "active": true,
+      "date_added": "2026-12-28",
+      "description": "Boatduck: parallel marketplace search with Boat.dev, Context.dev, and private search.",
+      "primitives": []
+    },
+    {
+      "id": "demo-shirudo",
+      "name": "shirudo-codex-poc",
+      "category": "Demos & Spectacles",
+      "subcategory": null,
+      "link": "https://github.com/zozo123/shirudo-codex-poc",
+      "author": "zozo123",
+      "author_link": "https://github.com/zozo123",
+      "active": true,
+      "date_added": "2026-12-28",
+      "description": "eBPF instrumentation for AI coding agents and a Codex npm supply-chain gym on Boat sandboxes",
+      "primitives": [
+        "agent"
+      ]
+    }
+  ],
+  "agent": {
+    "index": "https://raw.githubusercontent.com/nikolas-sapa/awesome-boat/main/llms.txt",
+    "full": "https://raw.githubusercontent.com/nikolas-sapa/awesome-boat/main/llms-full.txt",
+    "catalog": "https://raw.githubusercontent.com/nikolas-sapa/awesome-boat/main/catalog.json",
+    "contribute": "https://github.com/nikolas-sapa/awesome-boat/blob/main/AGENTS.md",
+    "boat_docs_llms": "https://docs.boat.dev/llms.txt",
+    "boat_docs_mcp": "https://docs.boat.dev/mcp"
+  }
+}

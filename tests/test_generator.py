@@ -131,6 +131,25 @@ def test_render_renders_subcategories(config):
     assert "### Runners" in text
 
 
+def test_render_keeps_entries_without_subcategory(config):
+    """A subcategory on one sibling must not hide the rest of the category."""
+    cats, intro, note, _, badges = config
+    rows = two_rows()
+    rows[1]["subcategory"] = "Runners"
+    text = gen.render(rows, cats, intro, note, today=FIXED_DATE, badges=badges)
+    assert "Entry One" in text
+    assert "Entry Two" in text
+    assert "### Runners" in text
+
+
+def test_registry_render_includes_every_active_link(config):
+    cats, intro, note, _, badges = config
+    rows = gen.load_rows()
+    text = gen.render(rows, cats, intro, note, today=FIXED_DATE, badges=badges)
+    missing = [r["id"] for r in rows if r["active"].strip().upper() == "TRUE" and r["link"] not in text]
+    assert missing == []
+
+
 # ---------------------------------------------------------------- golden file
 
 def test_render_golden_file(config, monkeypatch):

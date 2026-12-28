@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Boat platform docs
+    url: https://docs.boat.dev
+    about: Questions about the Boat product itself belong in the official docs, not in this list.
+  - name: Agent catalog
+    url: https://github.com/nikolas-sapa/awesome-boat/blob/main/catalog.json
+    about: Structured entries for agents and scripts.

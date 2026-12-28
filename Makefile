@@ -3,7 +3,7 @@
 render:            ## regenerate README.md from resources.csv
 	python3 generate_readme.py
 
-check:             ## CI-style dry-run: validate + verify README.md is current
+check:             ## CI-style dry-run: validate + verify generated files are current
 	python3 generate_readme.py --check
 
 test:              ## run the pytest suite

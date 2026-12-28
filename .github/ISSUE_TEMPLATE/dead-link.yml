@@ -1,0 +1,41 @@
+name: Dead or archived link
+description: A listed URL is gone, archived, or no longer about Boat
+title: "[dead] "
+labels: ["bug"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry name or id
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: What did you observe?
+      options:
+        - 404 or 410
+        - GitHub repo is archived
+        - Redirects to an unrelated project
+        - Project no longer mentions Boat
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Capture date and what you saw. A 403 from npm is not enough by itself; say whether the package page still exists in a browser.
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: Replacement link
+      description: Optional. Use this if the project moved.

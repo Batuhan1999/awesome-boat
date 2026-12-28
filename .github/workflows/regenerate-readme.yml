@@ -25,19 +25,19 @@ jobs:
         run: |
           git config user.name "awesome-boat bot"
           git config user.email "bot@users.noreply.github.com"
-          git add README.md
+          git add README.md catalog.json llms.txt llms-full.txt
           if git diff --cached --quiet; then
             echo "no change"
             exit 0
           fi
-          git commit -m "regenerate README from resources.csv"
+          git commit -m "regenerate README and agent catalog from resources.csv"
           # Other data workflows may have pushed to main meanwhile; replay our
           # fresh data on top (take ours on conflict) and retry the push.
           for i in 1 2 3; do
             if git push; then exit 0; fi
             git pull --rebase origin main || {
-              git checkout --theirs README.md 2>/dev/null || true
-              git add README.md
+              git checkout --theirs README.md catalog.json llms.txt llms-full.txt 2>/dev/null || true
+              git add README.md catalog.json llms.txt llms-full.txt
               git -c core.editor=true rebase --continue 2>/dev/null || true
             }
           done
