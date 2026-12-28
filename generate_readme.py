@@ -27,7 +27,6 @@ OUT = ROOT / "README.md"
 CATALOG = ROOT / "catalog.json"
 LLMS = ROOT / "llms.txt"
 LLMS_FULL = ROOT / "llms-full.txt"
-TICKER = ROOT / "data" / "ticker.csv"
 FIELDS = ["id", "name", "category", "subcategory", "link", "author", "author_link",
           "active", "date_added", "description"]
 REPO = "https://github.com/nikolas-sapa/awesome-boat"
@@ -85,56 +84,6 @@ def validate(rows, categories, primitives=()):
     return errors
 
 
-def active_github_repos():
-    """owner/repo for active rows whose link is a github.com URL."""
-    repos = set()
-    if not CSV_PATH.exists():
-        return repos
-    with CSV_PATH.open(newline="", encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            if not is_active(r):
-                continue
-            parts = r.get("link", "").strip().rstrip("/").split("//")[-1].split("/")
-            if len(parts) >= 3 and parts[0] == "github.com":
-                repos.add(f"{parts[1]}/{parts[2]}")
-    return repos
-
-
-def load_ticker_top(max_rows=10):
-    """Return (as_of_date, [rows]) for the newest ticker snapshot, or None when absent/empty.
-
-    Inactive catalog entries stay in the historical ticker file and drop out of this ranking.
-    """
-    if not TICKER.exists():
-        return None
-    with TICKER.open(newline="", encoding="utf-8") as f:
-        rows = [r for r in csv.DictReader(f) if r.get("date") and r.get("repo")]
-    if not rows:
-        return None
-    latest = max(r["date"] for r in rows)
-    allowed = active_github_repos()
-    snap = [r for r in rows if r["date"] == latest and r["repo"] in allowed]
-    snap.sort(key=lambda r: int(r.get("stars") or 0), reverse=True)
-    return latest, snap[:max_rows]
-
-
-def render_pulse(ticker):
-    as_of, snap = ticker
-    github_entries = 0
-    with CSV_PATH.open(newline="", encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            if "github.com" in r.get("link", "") and is_active(r):
-                github_entries += 1
-    lines = ["## Ecosystem pulse", "",
-             f"<sub>Top {len(snap)} GitHub-hosted entries by stars, collected nightly from the "
-             f"GitHub API. As of {as_of}; {github_entries} active GitHub-hosted entries in the list.</sub>",
-             "", "| Repository | Stars | Forks |", "|---|---:|---:|"]
-    for r in snap:
-        lines.append(f"| [{r['repo']}](https://github.com/{r['repo']}) | {r['stars']} | {r['forks']} |")
-    lines.append("")
-    return lines
-
-
 def entry_line(r):
     """One list line: name, description, then primitives as inline-code chips."""
     tags = " ".join(f"`{p}`" for p in split_primitives(r))
@@ -188,9 +137,6 @@ def render(rows, categories, intro, note, today=None, badges=None):
     for key, meaning in PRIMITIVE_HELP.items():
         lines.append(f"- `{key}`: {meaning}")
     lines.append("")
-    ticker = load_ticker_top()
-    if ticker:
-        lines += render_pulse(ticker)
     lines += ["## Table of Contents", ""]
     for c in categories:
         n = sum(1 for r in active_rows if r["category"] == c["name"])

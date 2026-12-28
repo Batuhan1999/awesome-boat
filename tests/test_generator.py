@@ -1,5 +1,4 @@
-"""Tests for generate_readme.py: validation rules, TOC counts, pulse section, golden render."""
-import csv
+"""Tests for generate_readme.py: validation rules, TOC counts, golden render."""
 import datetime
 import sys
 from pathlib import Path
@@ -101,31 +100,6 @@ def test_render_excludes_inactive_entries(config):
     assert "Entry One" in text
 
 
-def test_render_pulse_section(config, tmp_path, monkeypatch):
-    cats, intro, note, _, badges = config
-    monkeypatch.setattr(gen, "TICKER", tmp_path / "ticker.csv")
-    monkeypatch.setattr(gen, "active_github_repos", lambda: {"example/big"})
-    with (tmp_path / "ticker.csv").open("w", newline="") as f:
-        w = csv.writer(f)
-        w.writerow(["date", "repo", "stars", "forks"])
-        w.writerow(["2026-12-23", "example/big", "900", "20"])
-        w.writerow(["2026-12-23", "example/small", "10", "1"])
-        w.writerow(["2026-12-22", "example/old", "5000", "99"])  # older snapshot: ignored
-    text = gen.render(two_rows(), cats, intro, note, today=FIXED_DATE)
-    assert "## Ecosystem pulse" in text
-    assert "example/big" in text and "900" in text
-    assert "example/small" not in text  # inactive repos stay in the ticker file and leave the ranking
-    assert "example/old" not in text  # stale snapshot must not leak in
-    assert "As of 2026-12-23" in text
-
-
-def test_render_skips_pulse_without_ticker(config, tmp_path, monkeypatch):
-    cats, intro, note, _, badges = config
-    monkeypatch.setattr(gen, "TICKER", tmp_path / "missing.csv")
-    text = gen.render(two_rows(), cats, intro, note, today=FIXED_DATE)
-    assert "Ecosystem pulse" not in text
-
-
 def test_render_renders_subcategories(config):
     cats, intro, note, _, badges = config
     rows = make_rows(subcategory="Runners")
@@ -154,21 +128,12 @@ def test_registry_render_includes_every_active_link(config):
 
 # ---------------------------------------------------------------- golden file
 
-def test_render_golden_file(config, monkeypatch):
+def test_render_golden_file(config):
     """Full render of the committed registry against a committed golden file.
 
-    The Ecosystem pulse section renders live ticker data, which the PR merge
-    ref (main's nightly ticker commit merged in) can legitimately differ on —
-    so the golden test pins the ticker to a committed fixture and tests the
-    rest of the render deterministically. Pulse itself is covered separately
-    by test_render_includes_pulse.
     Regenerate with:  make golden  (only when the intended output changed).
     """
     cats, intro, note, _, badges = config
-    monkeypatch.setattr(
-        gen, "load_ticker_top",
-        lambda max_rows=10: ("2026-12-18", [{"repo": "example/one", "stars": 5, "forks": 1, "url": "https://github.com/example/one"}]),
-    )
     rows = gen.load_rows()
     text = gen.render(rows, cats, intro, note, today=FIXED_DATE, badges=badges)
     golden = (REPO / "tests" / "golden" / "README.golden.md").read_text(encoding="utf-8")

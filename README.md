@@ -28,23 +28,6 @@ Primitive tags, used only when the entry itself names them:
 - `api`: HTTP API, SDK, or CLI
 - `webhooks`: inbound event callbacks
 
-## Ecosystem pulse
-
-<sub>Top 10 GitHub-hosted entries by stars, collected nightly from the GitHub API. As of 2026-12-28; 75 active GitHub-hosted entries in the list.</sub>
-
-| Repository | Stars | Forks |
-|---|---:|---:|
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 396967 | 83306 |
-| [apache/airflow](https://github.com/apache/airflow) | 48110 | 18790 |
-| [openbot-hub/openbot](https://github.com/openbot-hub/openbot) | 19970 | 1987 |
-| [Anil-matcha/suparagent](https://github.com/Anil-matcha/suparagent) | 7437 | 995 |
-| [davidondrej/skills](https://github.com/davidondrej/skills) | 4453 | 630 |
-| [zeronsh/zeron](https://github.com/zeronsh/zeron) | 4022 | 425 |
-| [onecli/onecli](https://github.com/onecli/onecli) | 3745 | 294 |
-| [open-inspect/background-agents](https://github.com/open-inspect/background-agents) | 3604 | 526 |
-| [alchemy-run/alchemy](https://github.com/alchemy-run/alchemy) | 2501 | 378 |
-| [nottelabs/notte](https://github.com/nottelabs/notte) | 2152 | 192 |
-
 ## Table of Contents
 
 - [Official](#official) — 13

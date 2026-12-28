@@ -28,14 +28,6 @@ Primitive tags, used only when the entry itself names them:
 - `api`: HTTP API, SDK, or CLI
 - `webhooks`: inbound event callbacks
 
-## Ecosystem pulse
-
-<sub>Top 1 GitHub-hosted entries by stars, collected nightly from the GitHub API. As of 2026-12-18; 75 active GitHub-hosted entries in the list.</sub>
-
-| Repository | Stars | Forks |
-|---|---:|---:|
-| [example/one](https://github.com/example/one) | 5 | 1 |
-
 ## Table of Contents
 
 - [Official](#official) — 13
