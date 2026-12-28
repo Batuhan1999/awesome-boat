@@ -36,7 +36,7 @@ Primitive tags, used only when the entry itself names them:
 - [CI & Testing](#ci--testing) — 9
 - [Persistence & Lifecycle](#persistence--lifecycle) — 6
 - [SDKs & Observability](#sdks--observability) — 9
-- [Platform Integrations](#platform-integrations) — 15
+- [Platform Integrations](#platform-integrations) — 16
 - [Demos & Spectacles](#demos--spectacles) — 6
 - [Adjacent](#adjacent) — 2
 
@@ -167,6 +167,7 @@ _Boat as a first-class provider inside other products._
 - [OpenBot](https://github.com/openbot-hub/openbot) — Local-first desktop for teams of AI agents; hosted account servers start from named Boat snapshot templates and use Boat webhooks `snapshot` `webhooks`
 - [openclaw](https://github.com/openclaw/openclaw) — Agent framework with first-party Boat support (docs/install/boat.md)
 - [Sandbox Router (boat)](https://www.npmjs.com/package/@finalai/sandbox-router-boat) — Boat provider for the Sandbox Router over the public REST API `api`
+- [sbx](https://github.com/sbxhq/sbx) — Open-source orchestrator: a recipe in the repository gives every branch, pull request and coding agent its own sandbox with the app running, its own services and a preview link. Boat is one provider among E2B, Daytona, Modal and others `agent` `resume`
 - [Suparagent](https://github.com/Anil-matcha/suparagent) — Open-source AI coworkers with isolated computers and approvals; hosted preview is BYO-Boat-key `api`
 - [Zeron](https://github.com/zeronsh/zeron) — Native control plane for Claude Code/Codex/Cursor/Devin; Boat is the default sandbox provider
 
@@ -194,4 +195,4 @@ _Third-party reviews and explainers of Boat._
 
 **Adding something?** Open a [resource issue](https://github.com/nikolas-sapa/awesome-boat/issues/new?template=recommend-resource.yml) or a PR. One line on what it does and a link is enough. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-<sub>Descriptions are the authors' own, compressed. Snapshot discipline: stats quoted per-entry carry their capture date. 86 active entries. Last render: 2026-12-28.</sub>
+<sub>Descriptions are the authors' own, compressed. Snapshot discipline: stats quoted per-entry carry their capture date. 87 active entries. Last render: 2026-12-28.</sub>

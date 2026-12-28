@@ -61,8 +61,8 @@
     }
   ],
   "counts": {
-    "total": 91,
-    "active": 86
+    "total": 92,
+    "active": 87
   },
   "entries": [
     {
@@ -913,6 +913,22 @@
       "date_added": "2026-12-19",
       "description": "Agent vault: API keys never enter the sandbox. Boat is one named sandbox among E2B, Daytona, Modal, and Vercel",
       "primitives": []
+    },
+    {
+      "id": "int-sbx",
+      "name": "sbx",
+      "category": "Platform Integrations",
+      "subcategory": null,
+      "link": "https://github.com/sbxhq/sbx",
+      "author": "sbxhq",
+      "author_link": "https://github.com/sbxhq",
+      "active": true,
+      "date_added": "2026-12-28",
+      "description": "Open-source orchestrator: a recipe in the repository gives every branch, pull request and coding agent its own sandbox with the app running, its own services and a preview link. Boat is one provider among E2B, Daytona, Modal and others",
+      "primitives": [
+        "agent",
+        "resume"
+      ]
     },
     {
       "id": "int-open-inspect",
