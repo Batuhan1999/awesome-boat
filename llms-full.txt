@@ -98,7 +98,7 @@ Active entries as of 2026-12-28. Source of truth: resources.csv.
 - int-openbot | OpenBot | - | https://github.com/openbot-hub/openbot | snapshot,webhooks | Local-first desktop for teams of AI agents; hosted account servers start from named Boat snapshot templates and use Boat webhooks
 - int-openclaw | openclaw | - | https://github.com/openclaw/openclaw | - | Agent framework with first-party Boat support (docs/install/boat.md)
 - int-finalai | Sandbox Router (boat) | - | https://www.npmjs.com/package/@finalai/sandbox-router-boat | api | Boat provider for the Sandbox Router over the public REST API
-- int-sbx | sbx | - | https://github.com/sbxhq/sbx | agent,resume | Open-source orchestrator: every branch, pull request and coding agent gets its own sandbox with the app already running, its own database and a preview link, from one recipe in the repository. Boat is one provider among E2B, Daytona, Modal and others
+- int-sbx | sbx | - | https://github.com/sbxhq/sbx | agent,resume | Open-source orchestrator that turns any sandbox into your dev environment: write a recipe, and sbx sets up each sandbox with your app running, on your provider, for your coding agent. Boat is one provider among E2B, Daytona, Modal and others
 - int-suparagent | Suparagent | - | https://github.com/Anil-matcha/suparagent | api | Open-source AI coworkers with isolated computers and approvals; hosted preview is BYO-Boat-key
 - int-zeron | Zeron | - | https://github.com/zeronsh/zeron | - | Native control plane for Claude Code/Codex/Cursor/Devin; Boat is the default sandbox provider
 
